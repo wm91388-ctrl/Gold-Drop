@@ -1,5 +1,5 @@
-# Gold Drop Pre-Release 0.9
-
+# Gold Drop Release 1.0
+[CHANGELOG](GOLD.md)
 > Браузерная игра про апгрейд скинов. Крути. Выбивай. Забирай.
 
 **Версия:** 0.9 
